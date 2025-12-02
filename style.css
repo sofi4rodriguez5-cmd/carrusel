@@ -1,0 +1,52 @@
+body{
+    margin: 0 auto;
+    padding: 0;
+    width: 100;
+    display: flex;
+    justify-content: center;
+}
+
+
+#contenedor {
+background-color: rgba(255, 127,127,);
+width: 800px;
+height: 100px;
+display: flex;
+flex-wrap: nowrap;
+overflow:hidden;
+
+
+
+}
+.caja{
+flex-shrink: 0;
+width: 800px;
+height: 100px;
+position: relative;
+font-size: xx-large;
+display: flex;
+align-items:center ;
+justify-content: center;
+background-color:yellow;
+animation-name: myAnimation;
+animation-duration: 10s;
+animation-iteration-count: infinite;
+
+}
+
+
+@keyframes myAnimation{
+ 0% {
+    left: 0px;
+ }
+   33% { 
+   left: -800px;
+   }
+   66%{
+    left: -1600px;
+   }
+   100% {
+    left: 0px;
+   }
+}
+    
